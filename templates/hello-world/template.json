@@ -1,0 +1,15 @@
+{
+  "name": "hello-world",
+  "description": "Hello world template",
+  "project_name": "hello-world-project",
+
+  "folders": ["src"],
+
+  "files": {
+    "src/main.py": "print('Hello World from d_Pygen plugin!')",
+
+    "README.md": "# Hello World Plugin\nGenerated using d_Pygen",
+
+    "requirements.txt": ""
+  }
+}
